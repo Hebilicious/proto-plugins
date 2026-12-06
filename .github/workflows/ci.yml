@@ -26,7 +26,8 @@ jobs:
       - name: Install Rust toolchain
         run: |
           proto install rust
-          rust_bin_dir="$(proto bin rust --dir exes)"
+          rust_executable="$(proto bin rust --reporter text)"
+          rust_bin_dir="$(dirname "${rust_executable}")"
           rust_toolchain="$(basename "$(dirname "${rust_bin_dir}")")"
           rustup component add rustfmt --toolchain "${rust_toolchain}"
           rustup target add wasm32-wasip1 --toolchain "${rust_toolchain}"
