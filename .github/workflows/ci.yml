@@ -50,6 +50,7 @@ jobs:
           - hk
           - nu
           - ocaml
+          - typst
 
     steps:
       - name: Checkout

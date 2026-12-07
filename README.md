@@ -11,6 +11,7 @@ Plugins that only download prebuilt releases use the proto TOML plugin format v2
 | [HK](plugins/hk) | TOML | `https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/hk/hk.toml` |
 | [Nushell](plugins/nu) | TOML | `https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/nu/nu.toml` |
 | [OCaml](plugins/ocaml) | WASM | `github://hebilicious/proto-plugins/ocaml` |
+| [Typst](plugins/typst) | TOML | `https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/typst/typst.toml` |
 
 ## Installation
 
@@ -21,6 +22,7 @@ Add one or more plugins to `.prototools`:
 hk = "https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/hk/hk.toml"
 nu = "https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/nu/nu.toml"
 ocaml = "github://hebilicious/proto-plugins/ocaml"
+typst = "https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/typst/typst.toml"
 
 [tools.hk]
 version = "1.46.0"
@@ -30,6 +32,9 @@ version = "0.112.2"
 
 [tools.ocaml]
 version = "5.4.1"
+
+[tools.typst]
+version = "0.15.1"
 ```
 
 Or add them explicitly:
@@ -38,6 +43,7 @@ Or add them explicitly:
 proto plugin add hk https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/hk/hk.toml
 proto plugin add nu https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/nu/nu.toml
 proto plugin add ocaml github://hebilicious/proto-plugins/ocaml
+proto plugin add typst https://raw.githubusercontent.com/Hebilicious/proto-plugins/main/plugins/typst/typst.toml
 ```
 
 ## Development
@@ -53,6 +59,7 @@ Run a plugin-specific Docker e2e test:
 moon run hk:e2e
 moon run nu:e2e
 moon run ocaml:e2e
+moon run typst:e2e
 ```
 
 ## Hooks

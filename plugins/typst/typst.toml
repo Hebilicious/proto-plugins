@@ -1,0 +1,46 @@
+format = "2"
+
+[plugin]
+description = "Typst plugin for proto."
+homepage_url = "https://typst.app/"
+repository_url = "https://github.com/Hebilicious/proto-plugins"
+
+[metadata]
+name = "Typst"
+type = "command-line"
+default_version = "stable"
+minimum_proto_version = "0.63.0"
+
+[detect]
+files = [".typst-version"]
+
+[source.aliases]
+stable = "latest"
+
+[resolve]
+git_url = "https://github.com/typst/typst"
+
+[install]
+download_url = "https://github.com/typst/typst/releases/download/v{version}/{download_name}"
+
+[locate]
+exes_dirs = ["."]
+
+[locate.exes.typst]
+exe_path = "typst"
+primary = true
+
+[platform.linux]
+archs = ["x64", "arm64"]
+download_name = "typst-{arch}-unknown-linux-musl.tar.xz"
+archive_prefix = "typst-{arch}-unknown-linux-musl"
+
+[platform.macos]
+archs = ["x64", "arm64"]
+download_name = "typst-{arch}-apple-darwin.tar.xz"
+archive_prefix = "typst-{arch}-apple-darwin"
+
+[platform.windows]
+archs = ["x64", "arm64"]
+download_name = "typst-{arch}-pc-windows-msvc.zip"
+archive_prefix = "typst-{arch}-pc-windows-msvc"
