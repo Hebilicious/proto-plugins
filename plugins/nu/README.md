@@ -1,6 +1,6 @@
 # Nushell plugin
 
-[Nushell](https://www.nushell.sh/) TOML plugin for [proto](https://moonrepo.dev/proto).
+[Nushell](https://www.nushell.sh/) TOML plugin for [proto](https://titon.dev/proto).
 
 This plugin installs the official prebuilt Nushell release archives from
 [`nushell/nushell`](https://github.com/nushell/nushell/releases). It uses the

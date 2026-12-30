@@ -20,7 +20,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
  && rm -rf /var/lib/apt/lists/*
 
 RUN /usr/local/cargo/bin/rustup target add wasm32-wasip1
-RUN bash <(curl -fsSL https://moonrepo.dev/install/proto.sh) 0.63.1 --yes
+RUN --mount=type=bind,source=.prototools,target=/tmp/.prototools \
+    PROTO_VERSION="$(sed -n 's/^proto[[:space:]]*=[[:space:]]*"\([^"]*\)".*/\1/p' /tmp/.prototools)" \
+    && test -n "${PROTO_VERSION}" \
+    && set -o pipefail \
+    && curl -fsSL https://raw.githubusercontent.com/titon/website/refs/heads/master/web/public/install/proto.sh | bash -s -- "${PROTO_VERSION}" --yes
 
 WORKDIR /workspace
 COPY . .

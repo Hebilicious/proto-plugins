@@ -1,6 +1,6 @@
 # Typst plugin
 
-[Typst](https://typst.app/) TOML plugin for [proto](https://moonrepo.dev/proto).
+[Typst](https://typst.app/) TOML plugin for [proto](https://titon.dev/proto).
 
 This plugin installs the official prebuilt Typst release archives from
 [`typst/typst`](https://github.com/typst/typst/releases). It uses the

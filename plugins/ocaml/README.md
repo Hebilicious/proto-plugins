@@ -1,6 +1,6 @@
 # OCaml plugin
 
-[OCaml](https://ocaml.org/) WASM plugin for [proto](https://moonrepo.dev/proto).
+[OCaml](https://ocaml.org/) WASM plugin for [proto](https://titon.dev/proto).
 
 This plugin installs a realistic OCaml baseline:
 

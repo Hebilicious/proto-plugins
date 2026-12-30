@@ -1,6 +1,6 @@
 # proto-plugins
 
-Plugins for [proto](https://moonrepo.dev/proto), managed as a monorepo with [moon](https://moonrepo.dev/moon).
+Plugins for [proto](https://titon.dev/proto), managed as a monorepo with [moon](https://titon.dev/moon).
 
 Plugins that only download prebuilt releases use the proto TOML plugin format v2 (proto 0.63.0+). Plugins that need custom install logic are Rust WASM plugins.
 
