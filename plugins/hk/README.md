@@ -1,6 +1,6 @@
 # proto-hk
 
-HK TOML plugin for [proto](https://moonrepo.dev/proto).
+HK TOML plugin for [proto](https://titon.dev/proto).
 
 This plugin uses the proto TOML plugin format v2 and requires proto 0.63.0 or newer.
 
